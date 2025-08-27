@@ -1,0 +1,7 @@
+streamlit
+requests
+pandas
+validators
+email-validator
+python-dotenv
+
